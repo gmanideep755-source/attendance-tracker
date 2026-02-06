@@ -1,0 +1,79 @@
+body {
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    color:white;
+}
+
+.box {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding:25px;
+    border-radius:16px;
+    width:320px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2 {
+    text-align:center;
+    margin-bottom:15px;
+}
+
+input {
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    border-radius:8px;
+    border:none;
+}
+
+/* ADD BUTTON */
+.addBtn {
+    width:100%;
+    padding:10px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* CARD */
+.card {
+    background:rgba(255,255,255,0.15);
+    padding:10px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+/* ROW */
+.row {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* BUTTONS */
+button {
+    padding:6px 10px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.editBtn {
+    background:orange;
+    color:white;
+    margin-right:5px;
+}
+
+.deleteBtn {
+    background:#e74c3c;
+    color:white;
+}
